@@ -1,0 +1,6 @@
+{
+  "name": "Clínica Dentária do Calhabé, Lda.",
+  "description": "Demonstração comercial do website da Clínica Dentária do Calhabé, Lda., em Coimbra, Portugal. Cuidados de medicina dentária com acompanhamento personalizado na Rua do Brasil 338.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
